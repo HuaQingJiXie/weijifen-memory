@@ -195,7 +195,7 @@ function homeView(){
   h+='<div class="btnrow"><button class="btn" onclick="go(\'#/study\')">开始刷考点</button><button class="btn ghost" onclick="go(\'#/quiz\')">直接自测</button></div>';
   h+='</div>';
 
-  h+='<div class="card"><b style="font-size:15px">试卷结构（两份往年卷都这个格式）</b><table class="tb" style="margin-top:8px"><tr><th>题型</th><th>分值</th><th>怎么答</th></tr>';
+  h+='<div class="card"><b style="font-size:15px">试卷结构（按往年卷整理）</b><table class="tb" style="margin-top:8px"><tr><th>题型</th><th>分值</th><th>怎么答</th></tr>';
   D.struct.forEach(r=>{ h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td class="muted">'+r[2]+'</td></tr>' });
   h+='</table><p class="muted" style="margin:8px 0 0">两份往年卷结构略有差别：2019—2020 年那份是填空 6×3、选择 5×2、计算 6×7、中值 8、应用 16、证明 6；另一份是上面这个 10＋10＋42＋10＋12＋10＋6。考点完全重合，按上面这张表复习就行。</p>';
   h+='<div class="btnrow"><button class="btn ghost" onclick="go(\'#/exam\')">做模拟卷 A（100 分 · 含答案与评分点）</button></div></div>';
